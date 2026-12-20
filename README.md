@@ -2,11 +2,11 @@
 
 A Unity Editor tool that scans your open scenes for common problems and helps you fix them before they reach a build.
 
+![Scanning the demo scene, framing a floating object, snapping it to the ground and undoing the fix](docs/demo.gif)
+
 ![Scene Doctor window with the demo scene results](docs/window.png)
 
 ![Demo scene](docs/demo-scene.png)
-
-![Demo](docs/demo.gif)
 
 ## What it finds
 
