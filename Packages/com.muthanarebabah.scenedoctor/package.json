@@ -1,0 +1,27 @@
+{
+  "name": "com.muthanarebabah.scenedoctor",
+  "version": "1.0.0",
+  "displayName": "Scene Doctor",
+  "description": "Scans open scenes for common problems (missing scripts, floating or buried objects, duplicate colliders, invisible walls and more) and helps you fix them.",
+  "unity": "6000.3",
+  "license": "MIT",
+  "author": {
+    "name": "Muthana Rebabah",
+    "url": "https://github.com/Muthanarabab3h"
+  },
+  "documentationUrl": "https://github.com/Muthanarabab3h/SceneDoctor#readme",
+  "changelogUrl": "https://github.com/Muthanarabab3h/SceneDoctor/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Muthanarabab3h/SceneDoctor/blob/main/LICENSE",
+  "keywords": ["editor", "scene", "validation", "level design", "colliders"],
+  "dependencies": {
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.physics": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Demo Scene",
+      "description": "One example of every issue Scene Doctor detects, built from Unity primitives (URP).",
+      "path": "Samples~/DemoScene"
+    }
+  ]
+}

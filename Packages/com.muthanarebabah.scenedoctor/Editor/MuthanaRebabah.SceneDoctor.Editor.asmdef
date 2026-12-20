@@ -1,0 +1,7 @@
+{
+    "name": "MuthanaRebabah.SceneDoctor.Editor",
+    "rootNamespace": "MuthanaRebabah.SceneDoctor",
+    "references": [],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}
